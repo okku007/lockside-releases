@@ -148,3 +148,19 @@ code { overflow-wrap: anywhere; }
   .site-header .brand { gap: 8px; font-size: 15px; }
   .site-header .nav .btn { padding-inline: 10px; }
 }
+
+.footer-links { display: flex; align-items: center; gap: 8px 24px; flex-wrap: wrap; }
+.footer-icon { width: 44px; min-width: 44px; height: 44px; justify-content: center; border: 1px solid var(--border); border-radius: var(--r-md); }
+.footer-icon svg { display: block; }
+.footer-icon:hover { background: var(--blush); color: var(--ink); }
+
+.install-steps, .install-help { max-width: 780px; }
+.install-steps .step { grid-template-columns: minmax(0, 1fr); }
+.install-steps .step-text { flex-direction: row; align-items: flex-start; }
+.install-steps .step-text h2 { padding-top: 7px; }
+.install-steps .step-text p { margin-top: 8px; padding-top: 0; }
+.download-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.btn-outline { background: transparent; border-color: var(--border-strong); }
+.btn-outline:hover { background: var(--blush); border-color: var(--border-strong); }
+.help-link { text-decoration: none; font-size: 18px; font-weight: 700; }
+.help-link:hover { text-decoration: underline; }
