@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel><item xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
             <title>Lockside Beta 0.1.0</title>
+            <pubDate>Tue, 22 Dec 2026 20:36:37 +0000</pubDate>
+            <sparkle:version>21011</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"/>
+            <enclosure url="https://github.com/okku007/lockside-releases/releases/download/beta-v0.1.0-21011/Lockside-Beta-0.1.0-21011.zip" length="10135052" type="application/octet-stream" sparkle:edSignature="XukYa+JDwZABC9k9BYlo6pTCt0qW6u3CaqekSo1ZAxhJH8tDbZ1w3MbZ3abRtfKPqc/lcrqAyw1cBCo+4guxBw=="/>
+        </item><item xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+            <title>Lockside Beta 0.1.0</title>
             <pubDate>Tue, 22 Dec 2026 14:36:39 +0000</pubDate>
             <sparkle:version>21010</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
