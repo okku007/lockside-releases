@@ -1,6 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel><item xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
             <title>Lockside Beta 0.1.0</title>
+            <pubDate>Wed, 23 Dec 2026 15:32:46 +0000</pubDate>
+            <sparkle:version>21014</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## A layout for each display
+
+- **Every display keeps its own arrangement.** Move between your MacBook and a bigger monitor, and Lockside puts your widgets where you want them on each. It switches by itself.
+- **No setup needed.** On a display you haven't arranged, widgets keep to their corners and edges instead of scattering. Move or resize one there, and that display remembers it.
+- **Pick a display in Layout Studio or on Home.** See and arrange your widgets for each display you've used, even one that isn't plugged in.
+- Your widgets, their looks and their settings are the same on every display. Only position and size differ.]]></description>
+            <enclosure url="https://github.com/okku007/lockside-releases/releases/download/beta-v0.1.0-21014/Lockside-Beta-0.1.0-21014.zip" length="11204769" type="application/octet-stream" sparkle:edSignature="iosnjikp6w/UH7+GMxAm933lp/cEgiIaJc4J5Fu9hqsB9HLI9O883GpSAt5S7bQxn4pAxiGrOL67KSn7yvj9Aw=="/>
+        </item><item xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+            <title>Lockside Beta 0.1.0</title>
             <pubDate>Wed, 23 Dec 2026 13:32:50 +0000</pubDate>
             <sparkle:version>21013</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
