@@ -1,6 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel><item xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
             <title>Lockside Beta 0.1.0</title>
+            <pubDate>Wed, 23 Dec 2026 13:32:50 +0000</pubDate>
+            <sparkle:version>21013</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## A new look for Lockside
+
+- **Your wallpaper, everywhere.** Lockside's windows now sit on your own wallpaper, so what you see while setting up is what you get on the lock screen.
+- **A new Home.** See your lock screen, switch layouts and jump to your widgets from one place.
+- **Widget pages with live previews.** Change a look, size or setting and watch the widget update as you go. The Bare, Clear, Frosted and Dark pictures show your own widget too: your clock face, your song, your lyrics. While music plays, the Visualizer moves with it on Home and in Layout Studio, and Now Playing shows the line being sung.
+- **Layout Studio lists your widgets.** With nothing selected, the side panel shows everything in the layout. Hide, show or open a widget from there, or add one to an empty layout.
+- **Simpler sidebar.** Home, Layout Studio, Add widgets and Settings are at the top, with your widgets below. Search finds any page.
+
+## Fixed
+
+- A free widget no longer gets a PRO badge because of copies left behind by an older version.
+- The update window now tells you what's new. You're reading it.]]></description>
+            <enclosure url="https://github.com/okku007/lockside-releases/releases/download/beta-v0.1.0-21013/Lockside-Beta-0.1.0-21013.zip" length="11089660" type="application/octet-stream" sparkle:edSignature="lZQ4Mxc2PFTzwoyRS7sRtMN/3Brh373vphpxQazDYhBPlS7XxwpKMhYrG8On4eXHYa5b9ZpPN3pSA2EkUsCMAw=="/>
+        </item><item xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+            <title>Lockside Beta 0.1.0</title>
             <pubDate>Wed, 23 Dec 2026 06:14:57 +0000</pubDate>
             <sparkle:version>21012</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
