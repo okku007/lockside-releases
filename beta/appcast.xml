@@ -1,6 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel><item xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
             <title>Lockside Beta 0.1.0</title>
+            <pubDate>Thu, 24 Dec 2026 18:32:25 +0000</pubDate>
+            <sparkle:version>21016</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## Back Soon
+
+- **Step away and let people know when you'll be back.** Choose Back Soon in the menu bar and pick a time. Your Mac locks, and every screen shows "Back at 14:30" with the time left. Your widgets hide until you unlock.
+- **Three styles:** Door sign, Big type and Ring, all free. Add a short message, such as "Gone for lunch", on the new Back Soon page.
+- **Your screens stay on** until 5 minutes after you're due back. This uses more battery, so it stops below 20%, and you can turn it off on the Back Soon page.
+
+## Reminders
+
+- **See your next reminders on the lock screen,** overdue ones first, with a ring showing how much of today is done. Add it from Layout Studio, then allow access on its page.
+- **Tick them off without unlocking.** Click a circle, and you have 5 seconds to undo it. You can turn this off with "Tick off while locked".
+- **Small, Medium and Wide, all free.** Choose which lists each copy shows, or hide the titles. Extra copies need Pro.]]></description>
+            <enclosure url="https://github.com/okku007/lockside-releases/releases/download/beta-v0.1.0-21016/Lockside-Beta-0.1.0-21016.zip" length="11629472" type="application/octet-stream" sparkle:edSignature="m30KLbmeaJSbynjumY8FN7ptABVr9CZ2Sl+bLCaJ/M2zC/xO4p9F42gqZECJXyjcfMGCKNfVKHQpo17x5enmBA=="/>
+        </item><item xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+            <title>Lockside Beta 0.1.0</title>
             <pubDate>Thu, 24 Dec 2026 16:13:34 +0000</pubDate>
             <sparkle:version>21015</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
