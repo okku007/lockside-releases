@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel><item xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
             <title>Lockside Beta 0.1.0</title>
+            <pubDate>Thu, 24 Dec 2026 16:13:34 +0000</pubDate>
+            <sparkle:version>21015</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## No more phantom display
+
+- **Closing your Mac's lid no longer adds a nameless display.** Layout Studio and Home could list an extra "Not connected" display after the Mac slept with its lid closed. It's gone, and if you already have one, this update removes it.
+- Your layouts are unchanged on every display.]]></description>
+            <enclosure url="https://github.com/okku007/lockside-releases/releases/download/beta-v0.1.0-21015/Lockside-Beta-0.1.0-21015.zip" length="11209995" type="application/octet-stream" sparkle:edSignature="xhOF/aIAuWNUuNErXKAfZFObfV5RgQdd2YKgIaDAN7EGiBLcqrGUBKjLbEKBgROuC2A1cmH4VbX7YAiKUwuqCA=="/>
+        </item><item xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+            <title>Lockside Beta 0.1.0</title>
             <pubDate>Wed, 23 Dec 2026 15:32:46 +0000</pubDate>
             <sparkle:version>21014</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
